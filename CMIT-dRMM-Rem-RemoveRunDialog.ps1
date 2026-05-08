@@ -1,5 +1,5 @@
 <#
-Script:        CMIT-dRMM-Fix-RemoveRunDialog.ps1
+Script:        CMIT-dRMM-Rem-RemoveRunDialog.ps1
 Author:        pellis@cmitsolutions.com
 Version:       2026.05.08.001
 Description:   Sets HKLM NoRun = 1 to remove the Run dialog from the Start Menu
